@@ -6,3 +6,4 @@
 * python3.6.1
 * win10
 * pycharm
+* django 1.11
